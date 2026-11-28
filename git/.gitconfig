@@ -1,0 +1,12 @@
+[user]
+	email = i@maevik.dev
+	name = maevik
+
+[init]
+	defaultBranch = main
+
+[core]
+	editor = vim
+
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/
