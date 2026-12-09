@@ -9,5 +9,6 @@ scheduled_night_brightness = 0.35
 
 [nightlight]
 enabled = true
+force = true
 temperature_day = 5500
 temperature_night = 5400
