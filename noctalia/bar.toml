@@ -1,0 +1,11 @@
+[bar.default]
+start = ["workspaces"]
+center = ["date", "clock"]
+end = ["tray", "cpu", "mem", "gpu", "volume"]
+thickness = 25
+radius = 0
+margin_ends = 0
+padding = 5
+widget_spacing = 10
+hover_highlight = false
+color = "primary"

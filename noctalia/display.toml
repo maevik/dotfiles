@@ -1,0 +1,13 @@
+[location]
+auto_locate = false
+address = "Yangon, Myanmar"
+
+[brightness]
+enable_scheduled_brightness = true
+scheduled_day_brightness = 0.80
+scheduled_night_brightness = 0.35
+
+[nightlight]
+enabled = true
+temperature_day = 5500
+temperature_night = 5400

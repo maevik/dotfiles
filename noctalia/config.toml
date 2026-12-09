@@ -1,0 +1,5 @@
+[system.monitor]
+network_poll_seconds = 0
+
+[plugins]
+enabled = ["vn1k/cursor"]

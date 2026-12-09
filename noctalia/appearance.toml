@@ -1,0 +1,23 @@
+[theme]
+mode = "dark"
+source = "wallpaper"
+pure_black_dark = true
+wallpaper_scheme = "faithful"
+
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = [
+    "umbriel", "luciole", "foot",
+    "gtk3", "gtk4", "qt",
+]
+
+[theme.templates.user.ly]
+input_path = "templates/ly.ini"
+output_path = "$XDG_CACHE_HOME/ly/noctalia.ini"
+
+[wallpaper]
+directory = "/home/maevik/.config/wallpaper"
+transition = ["melt"]
+
+[backdrop]
+enabled = true

@@ -1,0 +1,39 @@
+[widget.workspaces]
+style = "minimal"
+occupied_color = "on_surface"
+empty_color = "outline_variant"
+focused_output_only = true
+change_color_on_hover = false
+
+[widget.clock]
+format = "{:%H:%M:%S}"
+color = "secondary"
+show_glyph = false
+
+[widget.date]
+format = "%Y-%m-%d"
+show_glyph = false
+
+[widget.cpu]
+type = "sysmon"
+custom_label = "CPU"
+visualization = "none"
+show_glyph = false
+
+[widget.mem]
+type = "sysmon"
+stat = "ram_used"
+custom_label = "MEM"
+visualization = "none"
+show_glyph = false
+
+[widget.gpu]
+type = "sysmon"
+stat = "gpu_usage"
+custom_label = "GPU"
+visualization = "none"
+show_glyph = false
+
+[widget.volume]
+mute_color = "#D9412F"
+show_label = false

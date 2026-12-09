@@ -1,0 +1,29 @@
+[control_center]
+sidebar = "compact"
+width = 700
+shortcuts = []
+show_session_button = false
+show_avatar_border = false
+
+[control_center.calendar]
+show_events_card = false
+show_week_numbers = true
+
+[dock]
+background_opacity = 0.75
+icon_size = 50
+radius = 0
+margin_edge = 20
+main_axis_padding = 8
+cross_axis_padding = 0
+item_spacing = 0
+reserve_space = false
+
+[notification]
+offset_x = 8
+
+[osd]
+enabled = false
+
+[bluetooth]
+connection_notifications = true

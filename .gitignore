@@ -1,0 +1,12 @@
+# Noctalia regenerates these palettes.
+/foot/themes/
+/umbriel/noctalia.toml
+
+/umbriel/*~
+
+# Emacs writes local state, installed packages, and generated themes here.
+/emacs/*
+!/emacs/init.el
+!/emacs/color.el
+!/emacs/dev.el
+!/emacs/org.el

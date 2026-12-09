@@ -1,0 +1,213 @@
+[include.optional]
+files = ["noctalia.toml"]
+
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false
+
+[appearance]
+border_width = 3
+corner_radius = 0
+
+[appearance.blur]
+radius = 3
+
+[layout]
+mode = "dwindle"
+
+[layout.dwindle]
+preserve_split = true
+new_toward_cursor = true
+
+[overview]
+workspace_wallpaper = false
+shortcuts = false
+
+[environment]
+QT_QPA_PLATFORMTHEME = "qt6ct"
+QT_QPA_PLATFORM = "wayland"
+
+[output.HDMI-A-1]
+mode = "1920x1080@100.000"
+position = [0, 0]
+vrr = "fullscreen"
+min_workspaces = 7
+
+[input]
+middle_click_paste = false
+
+[input.focus]
+follows_mouse = "sloppy"
+
+[input.cursor]
+theme = "Adwaita"
+follows_focus = true
+
+[input.mouse]
+natural_scroll = false
+accel_profile = "flat"
+
+[input.keyboard]
+repeat_rate = 50
+repeat_delay = 250
+
+[keybinds]
+
+# applications
+"Mod+Return" = { action = "spawn foot", repeat = false }
+"Mod+K" = { action = "spawn kwrite", repeat = false }
+"Mod+E" = "spawn luciole"
+"Mod+Z" = "spawn mpv --shuffle --loop-playlist=inf /mnt/Storage/Music*"
+"Mod+J" = "spawn ~/.local/bin/jphl"
+"Mod+Shift+J" = "spawn ~/.local/bin/jplu"
+
+# noctalia
+"Mod+D" = "spawn noctalia msg panel-toggle launcher"
+"Mod+S" = "spawn noctalia msg settings-toggle"
+"Mod+A" = "spawn noctalia msg panel-toggle control-center"
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+Shift+W" = "spawn noctalia msg panel-toggle wallpaper"
+"Mod+Ctrl+W" = { action = "spawn noctalia msg wallpaper-random", repeat = false }
+"Mod+Shift+S" = "spawn noctalia msg screenshot-region"
+"Mod+Backspace" = "spawn noctalia msg panel-toggle session"
+
+# window states
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Comma" = { action = "window-toggle-floating", repeat = false }
+"Mod+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+T" = { action = "layout-toggle-split", repeat = false }
+
+# focus
+"Mod+Tab" = "window-focus-last"
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Up" = "window-focus-up"
+"Mod+Down" = "window-focus-down"
+
+# move
+"Mod+Shift+Left" = "window-move-left"
+"Mod+Shift+Right" = "window-move-right"
+"Mod+Shift+Up" = "window-move-up"
+"Mod+Shift+Down" = "window-move-down"
+
+# swap
+"Mod+Ctrl+Left" = "window-swap-left"
+"Mod+Ctrl+Right" = "window-swap-right"
+"Mod+Ctrl+Up" = "window-swap-up"
+"Mod+Ctrl+Down" = "window-swap-down"
+
+# resize
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+
+# workspaces
+"Mod+W" = { action = "overview-toggle", repeat = false }
+"Mod+WheelUp" = "workspace-previous"
+"Mod+WheelDown" = "workspace-next"
+
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+
+# media
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# window rules
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = false
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+[[window_rule]]
+match.app_id = "^discord$"
+default_workspace = 3
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "^telegram$"
+default_workspace = 3
+default_maximize = true
+default_focused = false
+focus_on_activate = false
+
+[[window_rule]]
+match.app_id = "(photopea|obs)"
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "pavucontrol"
+default_floating = true
+default_floating_size_px = { width = 1200, height = 800 }
+
+[[window_rule]]
+match.app_id = "Calculator"
+default_floating = true
+default_floating_size_px = { width = 400, height = 600 }
+
+[[window_rule]]
+match.app_id = "dev.noctalia.luciole-chooser"
+default_floating = true
+default_floating_size_px = { width = 1250, height = 850 }
+
+[[window_rule]]
+match.title = "^annotate_toolbar$"
+default_floating = true
+default_focused = false
+
+# layer rules
+
+[[layer_rule]]
+match.namespace = '^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^"]*)$'
+blur = false
+
+[[layer_rule]]
+match.namespace = "^noctalia-(notification|dock|panel|attached-panel|osd)$"
+blur_optimized = false

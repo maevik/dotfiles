@@ -1,0 +1,35 @@
+[shell]
+font_family = "Iosevka Nerd Font"
+corner_radius_scale = 0
+circular_avatar = false
+polkit_agent = true
+date_format = "%Y-%m-%d (%A)"
+time_format = "{:%H:%M:%S}"
+settings_window_translucent = true
+show_close_buttons = false
+
+[shell.greeter_sync]
+auto_sync = true
+
+[shell.launcher]
+layout = "simple"
+categories = false
+
+[shell.panel]
+launcher_placement = "floating"
+
+[shell.screenshot]
+confirm_region = true
+remember_last_region = true
+region_border_width = 3
+region_dim_opacity = 0.5
+save_to_file = false
+
+[shell.session]
+show_shortcuts = false
+actions = [
+    { action = "lock", shortcut = "1" },
+    { action = "logout", shortcut = "2" },
+    { action = "reboot", shortcut = "4" },
+    { action = "shutdown", shortcut = "5", variant = "destructive" }
+]
