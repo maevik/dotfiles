@@ -19,8 +19,10 @@ categories = false
 launcher_placement = "floating"
 
 [shell.screenshot]
+format = "webp"
+quality = 100
 confirm_region = true
-remember_last_region = true
+# remember_last_region = true
 region_border_width = 3
 region_dim_opacity = 0.5
 save_to_file = false
